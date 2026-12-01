@@ -15,11 +15,15 @@
 ## Sobre mim
 
 
-Sou estudante de Engenharia de Software e busco uma oportunidade de estágio ou desenvolvimento júnior em Curitiba e região. Desenvolvo interfaces, APIs e automações e estudo aplicações práticas de inteligência artificial. Também trabalho com testes e bancos de dados.
+Sou estudante de Engenharia de Software, com experiência prática em desenvolvimento full-stack, análise de inteligência artificial, automação de processos e web design.
 
+Minha trajetória inclui atuação na YouSofts, desenvolvimento de mais de 50 landing pages, sites institucionais, e-commerces e sistemas personalizados.
 
-Gosto de entender o fluxo completo: interface, regras de negócio, integração, dados e verificação. Neste perfil, separo demonstrações executáveis de estudos de caso cujo código precisa permanecer privado.
+Idealizador e desenvolvedor da Stackfy, plataforma CRM com inteligência artificial integrada, com verticais direcionadas aos setores automotivo e de beleza.
 
+Tenho interesse em análise de sistemas, inteligência artificial aplicada, desenvolvimento de software e construção de produtos digitais.
+
+Busco oportunidades profissionais em Curitiba e região, além de trabalho remoto.
 
 ## Minha stack
 
