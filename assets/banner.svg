@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Victor Henrique Bayuk Pontes</title>
+  <desc id="desc">Desenvolvimento de software, automação e inteligência artificial aplicada</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a3155"/>
+      <stop offset="0.55" stop-color="#35528a"/>
+      <stop offset="1" stop-color="#624c80"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58d5e5"/>
+      <stop offset="1" stop-color="#a5a7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#background)"/>
+  <circle cx="1100" cy="-15" r="220" fill="#ffffff" opacity="0.035"/>
+  <circle cx="120" cy="300" r="170" fill="#ffffff" opacity="0.035"/>
+  <path d="M0 226 C260 248 440 210 650 230 C875 250 1040 210 1200 224 L1200 280 L0 280Z" fill="#0d1729" opacity="0.36"/>
+  <path d="M0 244 C245 266 430 232 650 248 C890 266 1015 238 1200 250 L1200 280 L0 280Z" fill="#0d1729" opacity="0.36"/>
+  <rect x="115" y="56" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="115" y="132" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Victor Henrique Bayuk Pontes</text>
+  <text x="117" y="184" fill="#e7eefc" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="400">Software  ·  Automação  ·  IA aplicada  ·  APIs</text>
+</svg>
